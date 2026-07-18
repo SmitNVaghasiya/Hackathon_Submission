@@ -1,0 +1,15 @@
+{
+  "id": "smitnvaghasiya/10-autogluon",
+  "title": "10 AutoGluon TimeSeries",
+  "code_file": "10_autogluon.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "smitnvaghasiya/01-eda-feature-engineering"
+  ]
+}

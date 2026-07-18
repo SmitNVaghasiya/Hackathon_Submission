@@ -1,0 +1,15 @@
+{
+  "id": "smitnvaghasiya/09-lstm-gru",
+  "title": "09 LSTM GRU",
+  "code_file": "09_lstm_gru.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "smitnvaghasiya/01-eda-feature-engineering"
+  ]
+}

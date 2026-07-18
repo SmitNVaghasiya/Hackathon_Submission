@@ -1,0 +1,15 @@
+{
+  "id": "smitnvaghasiya/07-nbeats-nhits",
+  "title": "07 N-BEATS N-HiTS",
+  "code_file": "07_nbeats_nhits.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "smitnvaghasiya/01-eda-feature-engineering"
+  ]
+}

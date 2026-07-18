@@ -1,0 +1,24 @@
+{
+  "id": "smitnvaghasiya/11-model-comparison-blend",
+  "title": "11 Model Comparison Blend",
+  "code_file": "11_model_comparison_blend.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "smitnvaghasiya/01-eda-feature-engineering",
+    "smitnvaghasiya/02-xgboost",
+    "smitnvaghasiya/03-lightgbm",
+    "smitnvaghasiya/04-catboost",
+    "smitnvaghasiya/05-stacked-ensemble",
+    "smitnvaghasiya/06-tft",
+    "smitnvaghasiya/07-nbeats-nhits",
+    "smitnvaghasiya/08-tabnet",
+    "smitnvaghasiya/09-lstm-gru",
+    "smitnvaghasiya/10-autogluon"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "smitnvaghasiya/03-lightgbm",
+  "title": "03 LightGBM Quantile",
+  "code_file": "03_lightgbm.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "smitnvaghasiya/01-eda-feature-engineering"
+  ]
+}

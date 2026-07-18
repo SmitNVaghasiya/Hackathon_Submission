@@ -1,0 +1,15 @@
+{
+  "id": "smitnvaghasiya/06-tft",
+  "title": "06 Temporal Fusion Transformer",
+  "code_file": "06_tft.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "smitnvaghasiya/01-eda-feature-engineering"
+  ]
+}

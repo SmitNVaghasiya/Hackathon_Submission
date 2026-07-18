@@ -1,0 +1,15 @@
+{
+  "id": "smitnvaghasiya/08-tabnet",
+  "title": "08 TabNet",
+  "code_file": "08_tabnet.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "smitnvaghasiya/01-eda-feature-engineering"
+  ]
+}

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables (.env.example is the committed template)
+.env
+.env.*
+!.env.example
+
+# AI tooling
+.agents/
+.claude/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated artifacts (pickle/model.pkl must stay committed per submission guide)
+data/processed/
+output/
+catboost_info/
+AutogluonModels/
+lightning_logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

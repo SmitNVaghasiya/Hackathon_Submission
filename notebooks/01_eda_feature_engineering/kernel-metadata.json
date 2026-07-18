@@ -1,0 +1,15 @@
+{
+  "id": "smitnvaghasiya/01-eda-feature-engineering",
+  "title": "01 EDA Feature Engineering",
+  "code_file": "01_eda_feature_engineering.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "smitnvaghasiya/campaign-states"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
