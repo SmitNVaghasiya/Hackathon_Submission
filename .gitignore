@@ -22,7 +22,6 @@ env/
 
 # Generated artifacts (pickle/model.pkl must stay committed per submission guide)
 data/processed/
-output/
 catboost_info/
 AutogluonModels/
 lightning_logs/
