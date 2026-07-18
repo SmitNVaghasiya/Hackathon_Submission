@@ -36,8 +36,7 @@ Rolling-origin weekly-refit protocol over the same origins: 90.9% overall.
 
 ```
 run.sh                  # entry point: features + predictions in one command
-requirements.txt        # pinned dependencies (scoring pipeline)
-requirements-app.txt    # extra dependencies for the local dashboard app
+requirements.txt        # pinned dependencies (pipeline + dashboard backend)
 data/                   # input CSVs (replaced with held-out data at test time)
 pickle/model.pkl        # trained model bundle (committed)
 src/
@@ -89,7 +88,7 @@ panels, an interactive budget simulator, channel contribution, and a
 rule-based operational summary.
 
 ```bash
-pip install -r requirements-app.txt
+pip install -r requirements.txt
 uvicorn backend.api:app --port 8000          # from the repo root
 
 cd frontend
