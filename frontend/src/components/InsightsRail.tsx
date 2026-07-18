@@ -53,12 +53,27 @@ export const InsightsRail = ({ insights: initial }: InsightsRailProps) => {
           onClick={() => void handleGenerate()}
           disabled={generating}
           aria-label="Generate AI causal analysis"
-          className="flex shrink-0 items-center gap-1.5 rounded-lg border border-line px-3 py-1.5 text-xs font-medium text-ink-mute transition-colors duration-150 hover:text-ink active:scale-[0.98] disabled:opacity-50"
+          className="flex shrink-0 items-center gap-1.5 rounded-lg bg-accent px-3.5 py-2 text-xs font-semibold text-white transition-all duration-150 hover:bg-accent/90 active:scale-[0.98] disabled:opacity-60"
         >
-          <Sparkle size={13} weight="bold" className="text-accent" aria-hidden />
-          {generating ? "Analyzing..." : "AI analysis"}
+          <Sparkle size={14} weight="fill" aria-hidden />
+          {generating ? "Analyzing..." : "Generate AI analysis"}
         </button>
       </div>
+
+      {!current.narrative && !generating && (
+        <p className="mt-3 rounded-lg bg-accent-soft px-3 py-2 text-xs leading-relaxed text-ink-mute">
+          Click Generate AI analysis for an LLM-written causal read of the forecast: drivers,
+          anomaly interpretation, risks, and a budget recommendation.
+        </p>
+      )}
+
+      {generating && (
+        <div className="mt-3 animate-pulse space-y-2" aria-hidden>
+          <div className="h-3 w-full rounded bg-line" />
+          <div className="h-3 w-5/6 rounded bg-line" />
+          <div className="h-3 w-4/6 rounded bg-line/70" />
+        </div>
+      )}
 
       {current.narrative && (
         <motion.div
